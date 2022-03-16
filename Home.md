@@ -1,0 +1,1 @@
+![](file:///C:/Users/nickc/Downloads/[N.CHAVEZ]ELK-STACK%20DIAGRAM.png)
